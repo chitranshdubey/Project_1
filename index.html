@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Atlas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>Research Atlas</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#papers">Papers</a>
+      <a href="#saved">My List</a>
+      <a href="#timeline">Timeline</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Explore Artificial Intelligence Research</h1>
+    <p>Discover important research papers and understand them in simple words.</p>
+    <a href="#papers"><button>Explore Papers</button></a>
+  </section>
+
+  <main>
+    <section>
+      <h2>Beginner Path</h2>
+      <p>Start learning with these simple research papers.</p>
+      <div id="beginnerList" class="grid"></div>
+    </section>
+
+    <section id="papers">
+      <h2>Research Paper Library</h2>
+      <input type="text" id="search" placeholder="Search papers...">
+
+      <select id="category">
+        <option value="All">All Topics</option>
+        <option value="Vision">Computer Vision</option>
+        <option value="Language">Language AI</option>
+        <option value="Learning">Machine Learning</option>
+      </select>
+
+      <div id="paperList" class="grid"></div>
+      <p id="noResults"></p>
+    </section>
+
+    <section id="saved">
+      <h2>My Reading List</h2>
+      <p>Papers you save will appear here.</p>
+      <div id="savedList" class="grid"></div>
+      <button id="clearButton" class="lightButton">Clear List</button>
+    </section>
+
+    <section id="timeline">
+      <h2>AI Research Timeline</h2>
+      <div id="timelineList"></div>
+    </section>
+
+    <section>
+      <h2>Research Websites</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>arXiv</h3>
+          <p>Find free research papers.</p>
+          <a href="https://arxiv.org/" target="_blank" rel="noopener">Visit arXiv</a>
+        </div>
+        <div class="card">
+          <h3>Google Scholar</h3>
+          <p>Search academic research.</p>
+          <a href="https://scholar.google.com/" target="_blank" rel="noopener">Visit Google Scholar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Research Atlas - A Beginner Friendly AI Research Guide</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
