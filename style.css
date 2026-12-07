@@ -1,0 +1,136 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5fa;
+  color: #252943;
+}
+
+header {
+  background: #252943;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h2 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+
+nav a:hover {
+  color: #ffc46b;
+}
+
+.hero {
+  background: #e5e7ff;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  color: #555;
+}
+
+button {
+  background: #6257d9;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4940b5;
+}
+
+main {
+  width: 86%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+section {
+  margin: 40px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e1e2eb;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card a {
+  color: #5146bd;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+input, select {
+  padding: 11px;
+  margin: 8px 8px 8px 0;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.lightButton {
+  background: #777;
+  margin-top: 12px;
+}
+
+.timelineItem {
+  border-left: 3px solid #6257d9;
+  padding: 5px 0 18px 15px;
+  margin: 15px 0;
+}
+
+footer {
+  background: #252943;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+}
